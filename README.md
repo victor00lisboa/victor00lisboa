@@ -25,3 +25,6 @@ criar interfaces modernas, acessíveis e responsivas.
 <br>
 <br>
  <a href="https://www.linkedin.com/in/victor-lisboa-4a8850243"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
+
+
+ [![Victor estatisticas](https://github-readme-stats.vercel.app/api?username=victor00lisboa)](https://github.com/anuraghazra/github-readme-stats)
